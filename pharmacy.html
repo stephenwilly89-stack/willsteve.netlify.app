@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraPharma — Pharmacy</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Online pharmacy: upload prescriptions, shop health products, and get pharmacist support.">
+</head>
+<body class="pharmacy-page">
+    <header class="main-header">
+        <div class="logo">AURA<span>PHARMA</span></div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="pharmacy.html" class="active">Pharmacy</a>
+        </nav>
+        <div class="search-bar">
+            <input type="search" placeholder="Search products...">
+            <button type="submit" aria-label="Search">🔍</button>
+        </div>
+    </header>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item" title="Home">
+            <span>🏠</span>
+            <span class="nav-label">Home</span>
+        </a>
+        <a href="pharmacy.html" class="nav-item" title="Offers">
+            <span>🎯</span>
+            <span class="nav-label">Offers</span>
+        </a>
+        <a href="checkout.html" class="nav-item" title="Checkout">
+            <span>🛒</span>
+            <span class="nav-label">Checkout</span>
+        </a>
+        <a href="pharmacy.html" class="nav-item active" title="Prescription">
+            <span>📋</span>
+            <span class="nav-label">Prescription</span>
+        </a>
+        <a href="pharmacy.html" class="nav-item" title="Stores">
+            <span>🏪</span>
+            <span class="nav-label">Stores</span>
+        </a>
+        <a href="account.html" class="nav-item active" title="Account">
+            <span>👤</span>
+            <span class="nav-label">Account</span>
+        </a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">AuraPharma Online Store</span>
+                <h1>Fast, Reliable Pharmacy Care</h1>
+                <p>Upload prescriptions, get pharmacist advice, and choose same-day pickup or delivery — all from a trusted local pharmacy.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn-primary">Browse Products</a>
+                    <a href="#prescription" class="btn-secondary">Upload Prescription</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="feature-grid">
+            <div class="feature-card">
+                <h2>Prescription Fulfillment</h2>
+                <p>Upload your prescription and we prepare it accurately for same-day pickup or secure delivery.</p>
+            </div>
+            <div class="feature-card">
+                <h2>Health & Wellness</h2>
+                <p>Vitamins, supplements, personal care, and OTC products from trusted brands.</p>
+            </div>
+            <div class="feature-card">
+                <h2>Expert Advice</h2>
+                <p>Ask our licensed pharmacists for guidance on medications, interactions, and proper use.</p>
+            </div>
+        </section>
+
+        <section id="products">
+            <h2>Featured Pharmacy Products</h2>
+            <div class="products-layout">
+                <div class="product-grid">
+                    <article class="product-card" data-product-id="eye-drops">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/5843448/pexels-photo-5843448.jpeg" alt="eye-drops" width="400" height="300">
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="wellness-pack">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="wellness-pack">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="cold-flu-care">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/3873140/pexels-photo-3873140.jpeg" alt="Cold & Flu Care" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Cold & Flu Care Bundle</h3>
+                            <p class="price">$16.99</p>
+                            <p class="product-desc">Clinically-formulated relief kit with pain/fever reducer, decongestant spray, and electrolyte sachets.</p>
+                            <ul>
+                                <li>Acetaminophen 500mg tablets (24 count)</li>
+                                <li>Saline nasal decongestant spray (1 oz)</li>
+                                <li>Electrolyte rehydration packets (3 sachets)</li>
+                            </ul>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="cold-flu-care">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="cold-flu-care">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="skin-repair-kit">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/18441532/pexels-photo-18441532.jpeg" alt="Skin Repair Kit" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Advanced Skin Repair Kit</h3>
+                            <p class="price">$34.99</p>
+                            <p class="product-desc">Dermatologist-recommended skincare system for sensitive and damaged skin. Hypoallergenic, fragrance-free.</p>
+                            <ul>
+                                <li>Gentle pH-balanced cleanser (6 oz)</li>
+                                <li>Hyaluronic acid moisturizer with SPF 30 (2 oz)</li>
+                                <li>Barrier repair serum with ceramides (1 oz)</li>
+                            </ul>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="skin-repair-kit">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="skin-repair-kit">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="cough-syrup">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/5634212/pexels-photo-5634212.jpeg" alt="Cough Syrup" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Organic Cough Syrup</h3>
+                            <p class="price">$12.99</p>
+                            <p class="product-desc">Natural remedy for persistent coughs. Made with organic ingredients and no artificial additives.</p>
+                            <ul>
+                                <li>Blackberry and honey flavor (8 oz)</li>
+                                <li>Contains elderberry extract for immune support</li>
+                                <li>Formulated for adults and children 6+</li>
+                            </ul>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="cough-syrup">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="cough-syrup">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="pain-relief-gel">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/7038242/pexels-photo-7038242.jpeg" alt="Pain Relief Gel" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Fast-Acting Pain Relief Gel</h3>
+                            <p class="price">$9.99</p>
+                            <p class="product-desc">Topical analgesic gel for sore muscles and joint pain. Non-greasy, quick absorption formula.</p>
+                            <ul>
+                                <li>Menthol and camphor blend for cooling relief</li>
+                                <li>Suitable for arthritis, sprains, and strains</li>
+                                <li>4 oz tube with easy application</li>
+                            </ul>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="pain-relief-gel">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="pain-relief-gel">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="hand-sanitizer">
+                        <div class="product-image">
+                            <img src="https://m.media-amazon.com/images/I/61fHCH8z4aL._SX466_PIbundle-2,TopRight,0,0_AA466SH20_.jpg" alt="Hand Sanitizer" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Alcohol-Free Hand Sanitizer</h3>
+                            <p class="price">$5.99</p>
+                            <p class="product-desc">Gentle, non-drying hand sanitizer with aloe vera and vitamin E. Kills 99.9% of germs without harsh chemicals.</p>
+                            <ul>
+                                <li>60 ml pump bottle for easy use</li>
+                                <li>Moisturizing formula with natural extracts</li>
+                                <li>Safe for frequent use on hands and skin</li>
+                            </ul>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="hand-sanitizer">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="hand-sanitizer">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="first-Aid-kit">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/5664736/pexels-photo-5664736.jpeg" alt="First Aid Kit" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Comprehensive First Aid Kit</h3>
+                            <p class="price">$29.99</p>
+                            <p class="product-desc">All-in-one first aid kit for home, travel, and outdoor activities. Includes bandages, antiseptics, and emergency supplies.</p>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="first-Aid-kit">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="first-Aid-kit">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="face-serum">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/34939703/pexels-photo-34939703.jpeg" alt="Vitamin C Face Serum" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Vitamin C Face Serum</h3>
+                            <p class="price">$19.99</p>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="face-serum">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="face-serum">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="Blood-pressure-Monitor">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/8088865/pexels-photo-8088865.jpeg" alt="Digital Blood Pressure Monitor" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Digital Blood Pressure Monitor</h3>
+                            <p class="price">$49</p>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="Blood-pressure-Monitor">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="Blood-pressure-Monitor">View Product</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-product-id="Baby-shampoo">
+                        <div class="product-image">
+                            <img src="https://images.pexels.com/photos/18066458/pexels-photo-18066458.jpeg" alt="Gentle Baby Shampoo" width="400" height="300">
+                        </div>
+                        <div class="product-info">
+                            <h3>Gentle Baby Shampoo</h3>
+                            <p class="price">$8.99</p>
+                        </div>
+                        <div class="button-group">
+                            <button class="button btn-primary" data-action="add" data-product-id="Baby-shampoo">Add to Cart</button>
+                            <button class="button btn-secondary" data-action="view" data-product-id="Baby-shampoo">View Product</button>
+                        </div>
+                    </article>
+                </div>
+                <aside class="cart-panel">
+                    <h2>Your Cart</h2>
+                    <div id="cart-items">
+                        <p>Your cart is currently empty.</p>
+                    </div>
+                    <p class="cart-total">Total: $<span id="cart-total">0.00</span></p>
+                    <button id="checkout-button" class="button btn-primary" disabled>Checkout</button>
+                </aside>
+            </div>
+        </section>
+
+        <section id="product-detail" class="detail-panel hidden">
+            <div class="detail-image">
+                <img id="detail-image" src="https://images.pexels.com/photos/29060334/pexels-photo-29060334.jpeg" alt="Product detail image">
+            </div>
+            <div>
+                <h2 id="detail-title">Product details</h2>
+                <p id="detail-description">Select a product to view a quick summary, ingredients, and benefits.</p>
+                <ul class="product-features" id="detail-features"></ul>
+                <p class="price" id="detail-price"></p>
+                <div class="button-group">
+                    <button class="button btn-primary" id="detail-add-button">Add to Cart</button>
+                    <button class="button btn-secondary" id="close-detail">Close</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="order-form-section" class="order-section hidden">
+            <h2>Submit Your Pharmacy Order</h2>
+            <p>Complete the order details below to send your request. Replace the form action with your own backend or Formspree endpoint to receive orders directly.</p>
+            <form id="order-form" action="https://formspree.io/f/xyzghjkl" method="POST" enctype="multipart/form-data">
+                <input type="hidden" name="cart_items" id="cart-items-field">
+                <input type="hidden" name="cart_total" id="cart-total-field">
+                <div class="order-summary">
+                    <h3>Order summary</h3>
+                    <ul id="order-summary-list"></ul>
+                </div>
+                <div class="form-row">
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" name="customer_name" placeholder="John Doe" required>
+                </div>
+                <div class="form-row">
+                    <label for="customer-email">Email</label>
+                    <input type="email" id="customer-email" name="customer_email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-row">
+                    <label for="customer-phone">Phone</label>
+                    <input type="tel" id="customer-phone" name="customer_phone" placeholder="(555) 123-4567" required>
+                </div>
+                <div class="form-row">
+                    <label for="delivery-option">Delivery Option</label>
+                    <select id="delivery-option" name="delivery_option" required>
+                        <option value="">Select option</option>
+                        <option value="pickup">Store Pickup (2–4 hours)</option>
+                        <option value="delivery">Same-day Delivery (+$5.99)</option>
+                        <option value="next-day">Next-day Delivery (+$3.99)</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="customer-address">Pickup / Delivery Details</label>
+                    <textarea id="customer-address" name="customer_address" rows="3" placeholder="Pickup at store or delivery address" required></textarea>
+                </div>
+                <div class="form-row">
+                    <label for="prescription-upload">Upload Prescription</label>
+                    <input type="file" id="prescription-upload" name="prescription_upload" accept=".pdf,image/*">
+                </div>
+                <div class="button-group">
+                    <button type="submit" class="button btn-primary">Submit Order</button>
+                    <button type="button" class="button btn-secondary" id="cancel-order">Cancel</button>
+                </div>
+                <div id="order-message" class="order-message"></div>
+            </form>
+        </section>
+
+        <section id="prescription">
+            <h2>Upload Your Prescription</h2>
+            <p>Securely upload your prescription and choose pickup or delivery. We'll confirm availability and timing by email or phone within 2 hours.</p>
+            <div class="contact-info-grid">
+                <div class="contact-block">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:orders@aurapharma.com">orders@aurapharma.com</a></p>
+                </div>
+                <div class="contact-block">
+                    <h3>📞 Phone</h3>
+                    <p><a href="tel:+2541123456789">+254-123-456-789</a></p>
+                </div>
+                <div class="contact-block">
+                    <h3>📍 Address</h3>
+                    <p>AuraPharma Pharmacy<br>2847 Wellness Avenue<br>San Francisco, CA 94103</p>
+                </div>
+                <div class="contact-block">
+                    <h3>⏰ Hours</h3>
+                    <p>Mon–Fri: 9am–8pm<br>Sat: 10am–6pm<br>Sun: 11am–5pm</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Why Choose AuraPharma?</h2>
+            <p>We prioritize your health with accurate prescriptions, approachable pharmacist support, and quick, reliable service. Established 2015, serving 15,000+ customers.</p>
+            <ul>
+                <li>✓ Licensed pharmacists with 20+ years combined experience</li>
+                <li>✓ Same-day pickup and next-day delivery to greater metro area</li>
+                <li>✓ Transparent pricing—no hidden fees or mark-ups</li>
+                <li>✓ HIPAA-compliant secure orders and privacy protection</li>
+                <li>✓ Trusted by local hospitals and health centers</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 AuraPharma. Trusted pharmacy care for your family.</p>
+        </footer>
+    </main>
+
+    <script src="index.js"></script>
+    <!-- WhatsApp contact/share button -->
+    <a class="whatsapp-float" data-phone="+1234567890" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20.52 3.48A11.94 11.94 0 0012 .5C6.21.5 1.5 5.2 1.5 11c0 1.9.5 3.7 1.44 5.28L.5 23.5l7.52-2.06A11.87 11.87 0 0012 22.5c5.79 0 10.5-4.7 10.5-10.5 0-2.8-1.07-5.43-3.98-8.52z" fill="#25D366"/>
+            <path d="M17.2 14.1c-.3-.15-1.8-.9-2.08-1s-.48-.15-.7.15c-.22.3-.85 1-.9 1.1-.05.15-.15.2-.3.07-.15-.15-.55-.55-1.05-.85-.38-.22-.64-.5-.9-.8-.07-.1-.02-.25.05-.4.07-.15.22-.45.33-.66.12-.22.15-.37.22-.6.07-.22 0-.4-.05-.55-.05-.15-.7-1.7-.96-2.35-.25-.6-.5-.55-.7-.55-.18 0-.38 0-.58 0-.2 0-.52.07-.8.37-.28.3-1.07 1.05-1.07 2.55 0 1.5 1.1 2.95 1.25 3.15.15.22 2.15 3.35 5.2 4.7 3.05 1.37 3.05.92 3.6.86.55-.07 1.8-.73 2.05-1.45.25-.72.25-1.35.18-1.45-.07-.1-.27-.15-.58-.3z" fill="#fff"/>
+        </svg>
+        <span class="whatsapp-label">WhatsApp</span>
+    </a>
+</body>
+</html>
